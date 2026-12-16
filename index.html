@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>राघव आणि सिया — शाही विवाह निमंत्रण</title>
+  <meta name="description" content="परमेश्वराच्या आशीर्वादाने राघव आणि सिया यांच्या जयपूर येथील शाही विवाह सोहळ्यास आपली स्नेहपूर्ण उपस्थिती प्रार्थनीय आहे." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="scroll-locked">
+
+  <!-- Global Floating Navigation Button (Top-Left) -->
+  <button id="menuToggleBtn" class="floating-menu-btn" type="button" aria-label="विवाह विभाग सूची उघडा" aria-expanded="false" aria-controls="navDrawer">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Slide-out Navigation Drawer -->
+  <nav id="navDrawer" class="nav-drawer" aria-label="विवाह विभाग" aria-hidden="true">
+    <div class="nav-drawer-backdrop" data-close-drawer></div>
+    <div class="nav-drawer-panel">
+      <button class="nav-close-btn" type="button" aria-label="सूची बंद करा" data-close-drawer>&times;</button>
+      <p class="nav-eyebrow" data-config="scrollOpening.invocation">॥ श्री गणेशाय नमः ॥</p>
+      <h2 class="nav-couple"><span data-config="couple.groomFirst">राघव</span> <span class="script-inline">आणि</span> <span data-config="couple.brideFirst">सिया</span></h2>
+      <ul class="nav-links">
+        <li><a href="#heroSection" data-close-drawer>निमंत्रण</a></li>
+        <li><a href="#ganeshSection" data-close-drawer>गणेश वंदना</a></li>
+        <li><a href="#countdownSection" data-close-drawer>मुहूर्त व माहिती</a></li>
+        <li><a href="#loveStorySection" data-close-drawer>आमची प्रेमकथा</a></li>
+        <li><a href="#celebrationsSection" data-close-drawer>विवाह सोहळे</a></li>
+        <li><a href="#gallerySection" data-close-drawer>आमचे क्षणचित्र</a></li>
+        <li><a href="#rsvpSection" data-close-drawer>उपस्थिती कळवा</a></li>
+        <li><a href="#hashtagSection" data-close-drawer>विवाह हॅशटॅग</a></li>
+        <li><a href="#closingSection" data-close-drawer>धन्यवाद व शेअर</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Global Floating Music Button (Bottom-Right) -->
+  <button id="musicToggleBtn" class="floating-music-btn" type="button" aria-label="मंगल संगीत सुरू करा" aria-pressed="false" title="भारतीय मंगल संगीत सुरू/बंद करा">
+    <svg class="music-icon music-icon--muted" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+      <line x1="22" y1="9" x2="16" y2="15"></line>
+      <line x1="16" y1="9" x2="22" y2="15"></line>
+    </svg>
+    <svg class="music-icon music-icon--playing" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+  </button>
+
+  <audio id="weddingAudio" preload="metadata" loop></audio>
+
+  <!-- =====================================================================
+       PAGE 01 — ROYAL SCROLL OPENING
+  ====================================================================== -->
+  <section id="scrollOpeningOverlay" class="page-scroll-opening" role="dialog" aria-modal="true" aria-label="Tap anywhere to unroll wedding invitation">
+    <div class="scroll-half scroll-half--top">
+      <div class="scroll-top-copy">
+        <p class="scroll-invocation" data-config="scrollOpening.invocation">॥ श्री गणेशाय नमः ॥</p>
+        <p class="scroll-eyebrow" data-config="scrollOpening.eyebrow">शुभ विवाह निमंत्रण</p>
+        <h1 class="scroll-names">
+          <span data-config="couple.groomFirst">राघव</span>
+          <span class="scroll-amp">आणि</span>
+          <span data-config="couple.brideFirst">सिया</span>
+        </h1>
+      </div>
+      <!-- Upper Antique Gold Scroll Rod -->
+      <div class="scroll-rod scroll-rod--top" aria-hidden="true">
+        <div class="scroll-finial scroll-finial--left"></div>
+        <div class="scroll-rod-shaft"></div>
+        <div class="scroll-ribbon-seal"><span>रासि</span></div>
+        <div class="scroll-finial scroll-finial--right"></div>
+      </div>
+    </div>
+
+    <div class="scroll-half scroll-half--bottom">
+      <!-- Lower Antique Gold Scroll Rod (splits away on open) -->
+      <div class="scroll-rod scroll-rod--bottom" aria-hidden="true">
+        <div class="scroll-finial scroll-finial--left"></div>
+        <div class="scroll-rod-shaft"></div>
+        <div class="scroll-finial scroll-finial--right"></div>
+      </div>
+      <div class="scroll-bottom-copy">
+        <p class="scroll-date" data-config="scrollOpening.dateLabel">Sunday, 12 December 2027</p>
+        <p class="scroll-tap-prompt" data-config="scrollOpening.promptText">TAP ANYWHERE TO UNROLL</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Continuous Mobile-First Wedding Canvas -->
+  <main id="weddingSite" class="wedding-canvas">
+
+    <!-- ===================================================================
+         PAGE 02 — COUPLE NAMES AND PALACE
+    ==================================================================== -->
+    <section id="heroSection" class="section-hero">
+      <!-- Decorative Hanging Temple Bells & Marigold Garlands (Top Corners) -->
+      <div class="hero-corner hero-corner--left" aria-hidden="true">
+        <svg viewBox="0 0 130 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0 H125 C95 25, 65 42, 0 54 Z" fill="#C89B54" fill-opacity="0.16" />
+          <!-- Leaf & marigold drape -->
+          <path d="M8 6 Q48 32 108 16" stroke="#4D773B" stroke-width="3" fill="none" />
+          <circle cx="18" cy="14" r="7" fill="#E68A2E" /><circle cx="34" cy="22" r="8" fill="#F0B136" />
+          <circle cx="52" cy="25" r="7" fill="#D94E4E" /><circle cx="70" cy="24" r="8" fill="#F0B136" />
+          <circle cx="88" cy="20" r="6" fill="#E68A2E" />
+          <!-- Hanging golden bells -->
+          <line x1="26" y1="22" x2="26" y2="112" stroke="#B68339" stroke-width="1.4" />
+          <path d="M18 112 C18 103, 34 103, 34 112 L37 123 H15 Z" fill="#C89B54" stroke="#8B5E20" stroke-width="1" />
+          <circle cx="26" cy="125" r="2.2" fill="#8B5E20" />
+          <line x1="56" y1="27" x2="56" y2="152" stroke="#B68339" stroke-width="1.4" />
+          <path d="M47 152 C47 142, 65 142, 65 152 L68 164 H44 Z" fill="#C89B54" stroke="#8B5E20" stroke-width="1" />
+          <circle cx="56" cy="167" r="2.5" fill="#8B5E20" />
+          <line x1="88" y1="22" x2="88" y2="88" stroke="#B68339" stroke-width="1.4" />
+          <path d="M81 88 C81 80, 95 80, 95 88 L97 97 H79 Z" fill="#C89B54" stroke="#8B5E20" stroke-width="1" />
+          <circle cx="88" cy="99" r="2" fill="#8B5E20" />
+        </svg>
+      </div>
+      <div class="hero-corner hero-corner--right" aria-hidden="true">
+        <svg viewBox="0 0 130 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M130 0 H5 C35 25, 65 42, 130 54 Z" fill="#C89B54" fill-opacity="0.16" />
+          <path d="M122 6 Q82 32 22 16" stroke="#4D773B" stroke-width="3" fill="none" />
+          <circle cx="112" cy="14" r="7" fill="#E68A2E" /><circle cx="96" cy="22" r="8" fill="#F0B136" />
+          <circle cx="78" cy="25" r="7" fill="#D94E4E" /><circle cx="60" cy="24" r="8" fill="#F0B136" />
+          <circle cx="42" cy="20" r="6" fill="#E68A2E" />
+          <line x1="104" y1="22" x2="104" y2="112" stroke="#B68339" stroke-width="1.4" />
+          <path d="M96 112 C96 103, 112 103, 112 112 L115 123 H93 Z" fill="#C89B54" stroke="#8B5E20" stroke-width="1" />
+          <circle cx="104" cy="125" r="2.2" fill="#8B5E20" />
+          <line x1="74" y1="27" x2="74" y2="152" stroke="#B68339" stroke-width="1.4" />
+          <path d="M65 152 C65 142, 83 142, 83 152 L86 164 H62 Z" fill="#C89B54" stroke="#8B5E20" stroke-width="1" />
+          <circle cx="74" cy="167" r="2.5" fill="#8B5E20" />
+          <line x1="42" y1="22" x2="42" y2="88" stroke="#B68339" stroke-width="1.4" />
+          <path d="M35 88 C35 80, 49 80, 49 88 L51 97 H33 Z" fill="#C89B54" stroke="#8B5E20" stroke-width="1" />
+          <circle cx="42" cy="99" r="2" fill="#8B5E20" />
+        </svg>
+      </div>
+
+      <div class="hero-names-block reveal-fade">
+        <p class="hero-name" data-config="couple.groomFirst">Raghav</p>
+        <p class="hero-weds script-word" data-config="couple.heroConnector">weds</p>
+        <p class="hero-name" data-config="couple.brideFirst">Siya</p>
+      </div>
+
+      <div class="hero-palace-wrap">
+        <img
+          src="assets/illustrations/hero-palace.jpg"
+          alt="राजवाड्याच्या दिशेने चालणारे राघव आणि सिया यांचे पारंपरिक राजस्थानी चित्र"
+          class="hero-palace-img"
+        />
+        <a href="#ganeshSection" class="scroll-down-cue" aria-label="निमंत्रणाकडे खाली स्क्रोल करा">
+          <span>खाली स्क्रोल करा</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 03 — GANESH VANDANA AND WEDDING INVITATION
+    ==================================================================== -->
+    <section id="ganeshSection" class="section-ganesh">
+      <!-- Flanking sandstone palace chhatris in top corners -->
+      <div class="arch-corner-palace arch-corner-palace--left" aria-hidden="true">
+        <svg viewBox="0 0 110 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 120 V45 L22 30 C28 14, 48 14, 54 30 L72 45 V120 Z" fill="#DDA97E" fill-opacity="0.45" stroke="#B68049" stroke-width="1.2"/>
+          <path d="M14 120 V68 C14 56, 40 56, 40 68 V120" fill="#B56E4C" fill-opacity="0.35" stroke="#9E6538" stroke-width="1"/>
+          <line x1="38" y1="6" x2="38" y2="18" stroke="#B68049" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="arch-corner-palace arch-corner-palace--right" aria-hidden="true">
+        <svg viewBox="0 0 110 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M110 120 V45 L88 30 C82 14, 62 14, 56 30 L38 45 V120 Z" fill="#DDA97E" fill-opacity="0.45" stroke="#B68049" stroke-width="1.2"/>
+          <path d="M96 120 V68 C96 56, 70 56, 70 68 V120" fill="#B56E4C" fill-opacity="0.35" stroke="#9E6538" stroke-width="1"/>
+          <line x1="72" y1="6" x2="72" y2="18" stroke="#B68049" stroke-width="1.5"/>
+        </svg>
+      </div>
+
+      <!-- Traditional Golden Scalloped Mughal Arch Frame -->
+      <div class="scalloped-arch-card reveal-up">
+        <svg class="scalloped-arch-svg" viewBox="0 0 380 590" preserveAspectRatio="none" aria-hidden="true">
+          <!-- Outer Scalloped Gold Arch -->
+          <path d="M18 572 V146
+                   C18 134, 34 126, 36 112
+                   C38 98, 56 92, 62 78
+                   C68 64, 88 60, 98 48
+                   C108 36, 130 34, 144 24
+                   C158 14, 174 14, 190 6
+                   C206 14, 222 14, 236 24
+                   C250 34, 272 36, 282 48
+                   C292 60, 312 64, 318 78
+                   C324 92, 342 98, 344 112
+                   C346 126, 362 134, 362 146 V572 Z"
+                fill="#F7E4D8" fill-opacity="0.58" stroke="#C89B54" stroke-width="1.6" />
+          <!-- Inner Delicate Hairline Arch -->
+          <path d="M26 564 V150
+                   C26 139, 41 132, 43 119
+                   C45 106, 62 100, 68 87
+                   C74 74, 92 70, 102 58
+                   C112 46, 133 44, 146 34
+                   C160 24, 175 24, 190 16
+                   C205 24, 220 24, 234 34
+                   C247 44, 268 46, 278 58
+                   C288 70, 306 74, 312 87
+                   C318 100, 335 106, 337 119
+                   C339 132, 354 139, 354 150 V564 Z"
+                fill="none" stroke="#C89B54" stroke-width="0.9" stroke-opacity="0.7" />
+        </svg>
+
+        <div class="ganesh-inner">
+          <p class="ganesh-title" data-config="ganeshVandana.invocation">॥ श्री गणेशाय नमः ॥</p>
+
+          <!-- Delicate Lord Ganesha Line & Watercolor SVG Illustration -->
+          <div class="ganesh-motif" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="84" height="84" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Halo aura -->
+              <circle cx="60" cy="48" r="30" fill="#E8C299" fill-opacity="0.28" stroke="#C89B54" stroke-width="0.9" stroke-dasharray="2 3"/>
+              <!-- Mukut (Crown) -->
+              <path d="M47 32 L60 14 L73 32 Z" fill="#D59F52" fill-opacity="0.45" stroke="#9B4442" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M51 32 C54 24, 66 24, 69 32" stroke="#9B4442" stroke-width="1.2"/>
+              <circle cx="60" cy="12" r="2.2" fill="#9B4442"/>
+              <!-- Ears -->
+              <path d="M45 36 C32 34, 26 48, 35 56 C39 59, 44 55, 46 50" fill="#E5AE87" fill-opacity="0.45" stroke="#9B4442" stroke-width="1.3"/>
+              <path d="M75 36 C88 34, 94 48, 85 56 C81 59, 76 55, 74 50" fill="#E5AE87" fill-opacity="0.45" stroke="#9B4442" stroke-width="1.3"/>
+              <!-- Head & Trunk -->
+              <path d="M46 36 C46 29, 74 29, 74 36 C76 44, 73 53, 66 56 C63 58, 61 63, 64 68 C67 72, 72 70, 72 66" stroke="#9B4442" stroke-width="1.5" stroke-linecap="round"/>
+              <!-- Tilak & Eyes -->
+              <path d="M60 33 V39 M58 37 H62" stroke="#B74A3D" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="53" cy="42" r="1.3" fill="#9B4442"/>
+              <circle cx="67" cy="42" r="1.3" fill="#9B4442"/>
+              <!-- Tusks -->
+              <path d="M52 53 Q49 58 53 60" stroke="#9B4442" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M68 53 Q70 56 68 58" stroke="#9B4442" stroke-width="1.2" stroke-linecap="round"/>
+              <!-- Torso & Seated Posture -->
+              <path d="M44 58 C38 68, 40 84, 60 86 C80 84, 82 68, 76 58" fill="#E8B892" fill-opacity="0.35" stroke="#9B4442" stroke-width="1.35"/>
+              <!-- Lotus Seat -->
+              <path d="M32 90 C44 85, 76 85, 88 90 C78 96, 42 96, 32 90 Z" fill="#D87D75" fill-opacity="0.35" stroke="#9B4442" stroke-width="1.2"/>
+              <path d="M46 94 Q60 101 74 94" stroke="#C89B54" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <p class="ganesh-shloka">
+            <span data-config="ganeshVandana.shlokaLine1">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।</span><br />
+            <span data-config="ganeshVandana.shlokaLine2">निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</span>
+          </p>
+
+          <p class="ganesh-hosts" data-config="ganeshVandana.hostNames">Shri. Rajendra Sharma &amp; Smt. Kavita Sharma</p>
+          <p class="ganesh-invite-line" data-config="ganeshVandana.inviteLine">
+            With the blessings of the Almighty, request the pleasure of your company at the wedding of their beloved children
+          </p>
+
+          <div class="ganesh-couple-block">
+            <p class="ganesh-person-name" data-config="couple.groomFirst">Raghav</p>
+            <p class="ganesh-parents" data-config="couple.groomParentsLabel">S/O Shri. Rajendra Sharma &amp; Smt. Kavita Sharma</p>
+            <p class="ganesh-connector script-word" data-config="couple.inviteConnector">and</p>
+            <p class="ganesh-person-name" data-config="couple.brideFirst">Siya</p>
+            <p class="ganesh-parents" data-config="couple.brideParentsLabel">D/O Shri. Prakash Tiwari &amp; Smt. Meenakshi Tiwari</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 04 — ROYAL PEACOCK GARDEN
+    ==================================================================== -->
+    <section id="peacockGardenSection" class="section-peacock-garden reveal-fade">
+      <img
+        src="assets/illustrations/peacock-garden.jpg"
+        alt="Two symmetrical Indian peacocks perched on a sandstone Rajasthani palace garden arch with red chhatris, tropical foliage and flowers"
+        class="full-bleed-illustration feather-top-bottom"
+        loading="lazy"
+      />
+    </section>
+
+    <!-- ===================================================================
+         PAGE 05 — FAMILY BLESSINGS
+    ==================================================================== -->
+    <section id="familyBlessingsSection" class="section-blessings reveal-up">
+      <div class="lotus-emblem" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="#C89B54" stroke-width="1.2">
+          <line x1="20" y1="3" x2="20" y2="37" /><line x1="3" y1="20" x2="37" y2="20" />
+          <line x1="8" y1="8" x2="32" y2="32" /><line x1="32" y1="8" x2="8" y2="32" />
+          <circle cx="20" cy="20" r="3.5" fill="#F2D8CB" />
+        </svg>
+      </div>
+      <div class="thin-divider"></div>
+
+      <p class="eyebrow-caps" data-config="familyBlessings.eyebrow">WITH THE BLESSINGS OF</p>
+      <p class="blessings-subhead" data-config="familyBlessings.heading">The elders of the Sharma and Tiwari families</p>
+
+      <div class="elder-block">
+        <p class="elder-names" data-config="familyBlessings.groomGrandparents">Late Shri. Ramesh Chandra Sharma &amp; Smt. Savitri Devi Sharma</p>
+        <p class="elder-sub" data-config="familyBlessings.groomGrandparentsSub">Grandparents of Raghav</p>
+      </div>
+
+      <div class="floral-dot-ornament" aria-hidden="true">❦</div>
+
+      <div class="elder-block">
+        <p class="elder-names" data-config="familyBlessings.brideGrandparents">Shri. Jagdish Prasad Tiwari &amp; Late Smt. Shanti Devi Tiwari</p>
+        <p class="elder-sub" data-config="familyBlessings.brideGrandparentsSub">Grandparents of Siya</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 06 — WEDDING COUNTDOWN
+    ==================================================================== -->
+    <section id="countdownSection" class="section-countdown reveal-up">
+      <div class="sunburst-ornament" aria-hidden="true">
+        <svg viewBox="0 0 120 26" width="90" height="20" fill="none" stroke="#C89B54" stroke-width="1">
+          <line x1="0" y1="20" x2="120" y2="20" stroke-opacity="0.35"/>
+          <line x1="60" y1="2" x2="60" y2="20"/><line x1="48" y1="7" x2="60" y2="20"/><line x1="72" y1="7" x2="60" y2="20"/>
+          <line x1="38" y1="14" x2="60" y2="20"/><line x1="82" y1="14" x2="60" y2="20"/>
+        </svg>
+      </div>
+
+      <p class="script-eyebrow" data-config="countdown.eyebrow">until we meet</p>
+      <h2 class="section-serif-title" data-config="countdown.heading">Counting the days</h2>
+      <p class="countdown-sub" data-config="countdown.subtitle">to The Wedding</p>
+
+      <div class="countdown-row" id="countdownDisplay" role="timer" aria-live="polite">
+        <div class="countdown-unit">
+          <div class="countdown-oval"><span id="cdDays">000</span></div>
+          <span class="countdown-label">दिवस</span>
+        </div>
+        <div class="countdown-unit">
+          <div class="countdown-oval"><span id="cdHours">00</span></div>
+          <span class="countdown-label">तास</span>
+        </div>
+        <div class="countdown-unit">
+          <div class="countdown-oval"><span id="cdMinutes">00</span></div>
+          <span class="countdown-label">मिनिटे</span>
+        </div>
+        <div class="countdown-unit">
+          <div class="countdown-oval"><span id="cdSeconds">00</span></div>
+          <span class="countdown-label">सेकंद</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 07 — GOOD TO KNOW
+    ==================================================================== -->
+    <section id="goodToKnowSection" class="section-good-to-know reveal-up">
+      <div class="thin-divider-flourish" aria-hidden="true">✦</div>
+      <h2 class="section-serif-title" data-config="goodToKnow.heading">Good to know</h2>
+
+      <div class="gtk-grid">
+        <div class="gtk-col">
+          <div class="gtk-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3">
+              <rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="gtk-col-title" data-config="goodToKnow.when.label">When</h3>
+          <p class="gtk-col-text" data-config="goodToKnow.when.date">Sunday, 12 December 2027</p>
+          <p class="gtk-col-meta" data-config="goodToKnow.when.time">7:30 pm</p>
+        </div>
+
+        <div class="gtk-col">
+          <div class="gtk-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>
+            </svg>
+          </div>
+          <h3 class="gtk-col-title" data-config="goodToKnow.where.label">Where</h3>
+          <p class="gtk-col-text" data-config="goodToKnow.where.venue">Jai Mahal Palace, Jaipur</p>
+          <a id="gtkMapLink" href="https://maps.google.com/?q=Jai+Mahal+Palace+Jaipur" target="_blank" rel="noopener noreferrer" class="gtk-map-link" data-config="goodToKnow.where.linkText">VIEW LOCATION</a>
+        </div>
+
+        <div class="gtk-col">
+          <div class="gtk-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M12 6a2 2 0 1 1 2 2c0 1.2-2 1.8-2 2.8L3.5 16.5A1.5 1.5 0 0 0 4.4 19h15.2a1.5 1.5 0 0 0 .9-2.5L12 10.8"/>
+            </svg>
+          </div>
+          <h3 class="gtk-col-title" data-config="goodToKnow.dressCode.label">Dress code</h3>
+          <p class="gtk-col-text" data-config="goodToKnow.dressCode.description">Festive yellows &amp; greens · Cocktail glam · Traditional formal</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 08 & PAGE 09 — ROYAL MANDAP TRANSITION & OUR LOVE STORY
+    ==================================================================== -->
+    <section id="loveStorySection" class="section-mandap-story">
+      <div class="mandap-architecture">
+        <img
+          src="assets/illustrations/mandap-entrance.jpg"
+          alt="Ornate antique-gold carved Indian temple mandap entrance with marigold garlands and golden steps"
+          class="mandap-bg-img"
+          loading="lazy"
+        />
+
+        <!-- Inner Sanctum Aperture sitting squarely inside the carved temple arch -->
+        <div class="mandap-sanctum" id="mandapSanctum">
+          <!-- PAGE 09: Scalloped Cream Parchment Panel inside Temple Frame -->
+          <article class="story-parchment">
+            <div class="parchment-scallop parchment-scallop--top" aria-hidden="true"></div>
+            <div class="story-parchment-body">
+              <p class="script-eyebrow" data-config="loveStory.eyebrow">Our story</p>
+              <h2 class="story-couple-title" data-config="loveStory.heading">Raghav &amp; Siya</h2>
+              <div id="loveStoryParagraphs" class="story-copy">
+                <p class="story-p story-p--dropcap">
+                  We met on a rainy evening in Mumbai, sharing an umbrella and a plate of street chaat. One monsoon became many, one city became several, and somewhere along the way a friendship quietly turned into forever.
+                </p>
+                <div class="story-heart-divider" aria-hidden="true">❦</div>
+                <p class="story-p">
+                  Seven years later, Raghav proposed at the very same chaat stall, and now we can't wait to celebrate with the people we love most.
+                </p>
+              </div>
+            </div>
+            <div class="parchment-scallop parchment-scallop--bottom" aria-hidden="true"></div>
+          </article>
+
+          <!-- PAGE 08: Carved Twin Temple Doors that part open on scroll/tap -->
+          <div class="mandap-doors-overlay" id="mandapDoors" aria-hidden="true">
+            <div class="mandap-door mandap-door--left">
+              <div class="mandap-door-frame">
+                <svg class="door-peacock-svg" viewBox="0 0 120 220" fill="none">
+                  <rect x="6" y="6" width="108" height="208" rx="4" stroke="#D7A759" stroke-width="2" fill="#461A1E"/>
+                  <rect x="14" y="14" width="92" height="192" stroke="#C89347" stroke-width="1" stroke-dasharray="3 2"/>
+                  <path d="M60 46 C76 58, 80 86, 60 112 C40 86, 44 58, 60 46 Z" fill="#C89347" fill-opacity="0.25" stroke="#D7A759" stroke-width="1"/>
+                  <circle cx="94" cy="112" r="5" fill="#E7C278" stroke="#6E4114" stroke-width="1.2"/>
+                </svg>
+                <span class="door-name" data-config="couple.groomFirst">Raghav</span>
+              </div>
+            </div>
+            <div class="mandap-door mandap-door--right">
+              <div class="mandap-door-frame">
+                <svg class="door-peacock-svg" viewBox="0 0 120 220" fill="none">
+                  <rect x="6" y="6" width="108" height="208" rx="4" stroke="#D7A759" stroke-width="2" fill="#461A1E"/>
+                  <rect x="14" y="14" width="92" height="192" stroke="#C89347" stroke-width="1" stroke-dasharray="3 2"/>
+                  <path d="M60 46 C76 58, 80 86, 60 112 C40 86, 44 58, 60 46 Z" fill="#C89347" fill-opacity="0.25" stroke="#D7A759" stroke-width="1"/>
+                  <circle cx="26" cy="112" r="5" fill="#E7C278" stroke="#6E4114" stroke-width="1.2"/>
+                </svg>
+                <span class="door-name" data-config="couple.brideFirst">Siya</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 10 — WEDDING CELEBRATIONS
+    ==================================================================== -->
+    <section id="celebrationsSection" class="section-celebrations">
+      <header class="celebrations-header reveal-up">
+        <p class="script-eyebrow" data-config="celebrations.eyebrow">the auspicious days</p>
+        <h2 class="section-serif-title" data-config="celebrations.heading">Wedding Celebrations</h2>
+        <p class="celebrations-subtitle" data-config="celebrations.subtitle">Save the dates and join us for every ceremony</p>
+      </header>
+
+      <!-- Rendered dynamically from WEDDING_CONFIG.celebrations.events -->
+      <div id="celebrationsList" class="celebrations-list"></div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 11 — OUR GALLERY
+    ==================================================================== -->
+    <section id="gallerySection" class="section-gallery">
+      <div class="gallery-header-wrap reveal-up">
+        <!-- Small Decorative Tilted Polaroid Thumbnails around the Heading -->
+        <div class="gallery-scatter-thumbs" id="galleryScatterThumbs" aria-hidden="true"></div>
+
+        <p class="script-eyebrow" data-config="gallery.eyebrow">moments we keep</p>
+        <h2 class="section-serif-title" data-config="gallery.heading">Our Gallery</h2>
+      </div>
+
+      <!-- Centered Photo Carousel with Peek Neighbors -->
+      <div class="gallery-carousel" id="galleryCarousel" aria-roledescription="carousel" aria-label="Couple photo gallery">
+        <div class="gallery-viewport" id="galleryViewport">
+          <div class="gallery-track" id="galleryTrack"></div>
+        </div>
+
+        <p class="gallery-caption" id="galleryCaption">The proposal</p>
+
+        <div class="gallery-controls">
+          <button id="galleryPrevBtn" class="gallery-nav-btn" type="button" aria-label="Previous photograph">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <span class="gallery-counter" id="galleryCounter">1 / 6</span>
+          <button id="galleryNextBtn" class="gallery-nav-btn" type="button" aria-label="Next photograph">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="sunburst-ornament sunburst-ornament--bottom" aria-hidden="true">
+        <svg viewBox="0 0 120 26" width="90" height="20" fill="none" stroke="#C89B54" stroke-width="1">
+          <line x1="0" y1="20" x2="120" y2="20" stroke-opacity="0.35"/>
+          <line x1="60" y1="2" x2="60" y2="20"/><line x1="48" y1="7" x2="60" y2="20"/><line x1="72" y1="7" x2="60" y2="20"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 12 — RSVP FORM
+    ==================================================================== -->
+    <section id="rsvpSection" class="section-rsvp reveal-up">
+      <div class="rsvp-oval-frame">
+        <div class="lotus-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="24" height="24" fill="none" stroke="#C89B54" stroke-width="1.2">
+            <line x1="20" y1="3" x2="20" y2="37" /><line x1="3" y1="20" x2="37" y2="20" />
+            <line x1="8" y1="8" x2="32" y2="32" /><line x1="32" y1="8" x2="8" y2="32" />
+            <circle cx="20" cy="20" r="3.5" fill="#F2D8CB" />
+          </svg>
+        </div>
+
+        <p class="script-eyebrow" data-config="rsvp.eyebrow">kindly reply</p>
+        <h2 class="section-serif-title" data-config="rsvp.heading">Will you join us?</h2>
+        <p class="rsvp-subtitle" data-config="rsvp.subtitle">Kindly let us know if you'll be joining us by 1 November 2027.</p>
+
+        <form id="rsvpForm" class="rsvp-form" novalidate>
+          <div class="form-field">
+            <label for="rsvpName">आपले नाव *</label>
+            <input id="rsvpName" name="name" type="text" placeholder="पूर्ण नाव" required autocomplete="name" />
+          </div>
+
+          <fieldset class="form-field">
+            <legend>आपण उपस्थित राहणार का? *</legend>
+            <div class="attendance-grid" role="radiogroup" aria-label="उपस्थिती स्थिती">
+              <label class="attend-card">
+                <input type="radio" name="attendance" value="आनंदाने येईन" required />
+                <span class="attend-card-inner">
+                  <span class="attend-icon" aria-hidden="true">🎉</span>
+                  <span class="attend-title">आनंदाने येईन</span>
+                  <span class="attend-sub">नक्की उपस्थित राहीन</span>
+                </span>
+              </label>
+              <label class="attend-card">
+                <input type="radio" name="attendance" value="येण्याचा प्रयत्न करेन" />
+                <span class="attend-card-inner">
+                  <span class="attend-icon" aria-hidden="true">✨</span>
+                  <span class="attend-title">प्रयत्न करेन</span>
+                  <span class="attend-sub">अजून नक्की नाही</span>
+                </span>
+              </label>
+              <label class="attend-card">
+                <input type="radio" name="attendance" value="येणे शक्य नाही" />
+                <span class="attend-card-inner">
+                  <span class="attend-icon" aria-hidden="true">💛</span>
+                  <span class="attend-title">शक्य नाही</span>
+                  <span class="attend-sub">क्षमा असावी</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-field">
+            <label for="rsvpPhone">संपर्क क्रमांक</label>
+            <input id="rsvpPhone" name="phone" type="tel" placeholder="मोबाईल नंबर" autocomplete="tel" />
+          </div>
+
+          <div class="form-field">
+            <label for="rsvpEmail">ईमेल</label>
+            <input id="rsvpEmail" name="email" type="email" placeholder="tumcha@example.com" autocomplete="email" />
+          </div>
+
+          <div class="form-field">
+            <label for="rsvpSong">संगीत सोहळ्यासाठी गाण्याची विनंती?</label>
+            <input id="rsvpSong" name="song" type="text" placeholder="गाण्याचे नाव किंवा गायक" />
+          </div>
+
+          <div class="form-field">
+            <label for="rsvpMessage">वधू-वरांसाठी शुभेच्छा संदेश (ऐच्छिक)</label>
+            <textarea id="rsvpMessage" name="message" rows="3" placeholder="आपल्या शुभेच्छा लिहा..."></textarea>
+          </div>
+
+          <button id="rsvpSubmitBtn" type="submit" class="terracotta-pill-btn" data-config="rsvp.submitLabel">प्रतिसाद पाठवा</button>
+          <p id="rsvpStatusMsg" class="rsvp-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 13 — WEDDING HASHTAG
+    ==================================================================== -->
+    <section id="hashtagSection" class="section-hashtag reveal-up">
+      <div class="monogram-seal" aria-hidden="true">
+        <svg viewBox="0 0 110 110" width="84" height="84">
+          <defs>
+            <radialGradient id="goldSealGrad" cx="40%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#E5BB6B"/>
+              <stop offset="60%" stop-color="#C88E3F"/>
+              <stop offset="100%" stop-color="#9A6421"/>
+            </radialGradient>
+          </defs>
+          <circle cx="55" cy="55" r="46" fill="url(#goldSealGrad)" />
+          <circle cx="55" cy="55" r="39" fill="none" stroke="#F8E1B4" stroke-width="0.9" stroke-dasharray="2 2"/>
+          <circle cx="55" cy="55" r="34" fill="none" stroke="#7E4D14" stroke-width="0.7"/>
+          <text x="55" y="61" text-anchor="middle" font-family="'Noto Serif Devanagari', 'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="600" fill="#54300B" id="monogramInitials">रासि</text>
+        </svg>
+      </div>
+
+      <p class="eyebrow-caps" data-config="hashtag.eyebrow">OUR WEDDING HASHTAG</p>
+      <p class="hashtag-display" id="hashtagText" data-config="hashtag.tag">#RaghavWedsSiya</p>
+      <p class="hashtag-note" data-config="hashtag.note">Tag every photo you take with us, so we see them all.</p>
+      <button id="copyHashtagBtn" type="button" class="terracotta-pill-btn terracotta-pill-btn--compact" data-config="hashtag.buttonText">COPY HASHTAG</button>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 14 — THANK YOU AND SHARING
+    ==================================================================== -->
+    <section id="closingSection" class="section-closing reveal-up">
+      <p class="script-eyebrow" data-config="closing.eyebrow">with love and gratitude</p>
+      <h2 class="closing-thankyou" data-config="closing.heading">Thank you</h2>
+      <p class="closing-message" data-config="closing.message">We can't wait to celebrate this day with you.</p>
+
+      <div class="closing-couple-block">
+        <p class="closing-name" data-config="couple.groomFirst">Raghav</p>
+        <p class="closing-and script-word" data-config="couple.closingConnector">and</p>
+        <p class="closing-name" data-config="couple.brideFirst">Siya</p>
+      </div>
+
+      <p class="eyebrow-caps share-title" data-config="closing.shareTitle">SHARE THIS INVITATION</p>
+
+      <div class="share-pills-grid">
+        <button id="shareCopyBtn" type="button" class="share-pill">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span>लिंक कॉपी करा</span>
+        </button>
+        <a id="shareWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="share-pill">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>व्हॉट्सॲप</span>
+        </a>
+        <a id="shareEmailBtn" href="#" class="share-pill">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>ईमेल</span>
+        </a>
+        <a id="shareSmsBtn" href="#" class="share-pill">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>एसएमएस</span>
+        </a>
+        <button id="shareNativeBtn" type="button" class="share-pill">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          <span>शेअर करा</span>
+        </button>
+        <button id="shareQrBtn" type="button" class="share-pill">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM17 17h4v4h-4zM14 20h3"/></svg>
+          <span>क्यूआर कोड</span>
+        </button>
+      </div>
+      <p id="shareFeedback" class="share-feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 15 — ROYAL ELEPHANT CLOSING
+    ==================================================================== -->
+    <section id="elephantClosingSection" class="section-elephant-closing reveal-fade">
+      <img
+        src="assets/illustrations/elephant-closing.jpg"
+        alt="Two richly decorated royal Indian elephants facing each other with raised trunks holding a pink lotus above a reflective palace water garden"
+        class="full-bleed-illustration feather-top"
+        loading="lazy"
+      />
+    </section>
+  </main>
+
+  <!-- QR Code Modal -->
+  <div id="qrModal" class="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
+    <div class="qr-modal-backdrop" data-close-qr></div>
+    <div class="qr-modal-card">
+      <button class="qr-close-btn" type="button" aria-label="क्यूआर कोड बंद करा" data-close-qr>&times;</button>
+      <p class="script-eyebrow">पाहण्यासाठी स्कॅन करा</p>
+      <h3 id="qrModalTitle" class="qr-title">राघव आणि सिया</h3>
+      <canvas id="qrCanvas" width="220" height="220" aria-label="विवाह निमंत्रणाचा क्यूआर कोड"></canvas>
+      <p id="qrUrlText" class="qr-url"></p>
+      <button id="qrDownloadBtn" type="button" class="terracotta-pill-btn terracotta-pill-btn--compact">क्यूआर डाउनलोड करा</button>
+    </div>
+  </div>
+
+  <script src="wedding-config.js"></script>
+  <script src="animations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
